@@ -25,6 +25,7 @@
       heroDirectionOne: 'Machine Learning', heroDirectionTwo: 'Algorithms', heroDirectionThree: 'Artificial Intelligence & AI Agents', heroDirectionFour: 'Mathematical Modeling',
       localTime: 'Beijing time', lastUpdated: 'Updated', pageViews: 'Views', visitorIp: 'IP', locationXiamen: 'Xiamen, Fujian',
       newsLabel: 'News', newsIntro: 'Recent updates',
+      newsNov2026: 'Upgraded <a class="mentor-link" href="assets/papers/deltanar-aaai2027.pdf?v=web-20261130" target="_blank" rel="noopener">DeltaNAR</a> with GPU-native Anytime-DeltaNAR (n=2048 &amp; 10 real-world networks) and drafted <a class="mentor-link" href="assets/papers/sam2-rpm-iccv2027.pdf?v=web-20261130" target="_blank" rel="noopener">SAM2-RPM</a> (targeting ICCV 2027) with Prof. Chao Yang (HKUST AMC).',
       newsHackathon: 'Built <a class="mentor-link" href="https://andyshan11.github.io/courtvision/samples/amen-training-analysis-v21.mp4" target="_blank" rel="noopener">CourtVision</a> for the <a class="mentor-link" href="https://du5imhgxabl0d.cloudfront.net/portal" target="_blank" rel="noopener">NBA × AWS Broadcast Code 12 Hackathon</a>.',
       newsOne: 'Personal homepage launched.',
       newsTwo: 'Summer research collaboration at HKUST with <a class="mentor-link" href="https://sites.google.com/site/eeyangc/" target="_blank" rel="noopener" aria-label="Prof. Can Yang\'s homepage">Prof. Can Yang</a>.',
@@ -36,7 +37,7 @@
       selectedManuscripts: 'Selected manuscripts', researchTitle: 'Selected research',
       researchIntro: 'My work spans machine learning, algorithms, artificial intelligence, AI agents, and mathematical modeling.',
       filterAll: 'All', filterCausal: 'Causal AI', filterAgents: 'Agents', filterGraphs: 'Graphs & reasoning',
-      venueIclr: 'ICLR · Under review', venueAaai: 'AAAI 2027 · Under review',
+      venueIclr: 'ICLR · Under review', venueAaai: 'AAAI 2027 · Under review', venueIccv: 'ICCV 2027 · In preparation',
       venueArxiv: 'arXiv preprint',
       reviewNote: '<span></span>(Previous NeurIPS scores: <strong>5 4 4</strong>)', corresponding: '<sup>*</sup> Corresponding author.',
       prcdDiagramTitle: 'Calibrate trust before using a prior', prcdData: 'Observational data', prcdPrior: 'Imperfect prior',
@@ -52,7 +53,8 @@
       deltaProcess: 'Edit encoder<br><small>semiring messages</small>', deltaGates: 'Two gates<br><small>affected · copy-safe</small>',
       deltaCopy: 'Safe → copy', deltaRepair: 'Unsafe → recompute', deltaOutput: 'Updated solution',
       deltaNote: 'The old witness becomes a first-class computational resource.',
-      deltaDesc: 'Separates state that remains valid after a graph update from state that must be recomputed, enabling incremental reasoning without unsafe copying.',
+      deltaDesc: 'Separates safe reuse from local repair after graph edits, and extends to Anytime-DeltaNAR with GPU-native O(log n) Bellman certification, 0% deadline timeouts, and zero-shot transfer to 10 real-world networks up to n=2048.',
+      sam2Desc: 'Grafts GPU-native logit-space local-ROI Residual Probability Memory (0.88 ms/click) and a counterfactual utility forest onto frozen SAM2.1 backbones, cutting end-to-end session latency by 31.8%–48.7% on A100 BF16 with zero-refit transfer across all 4 scales and external benchmarks.',
       claimDiagramTitle: 'Name the claim before choosing the score', claimFailure: 'Failed source plan',
       claimTargets: 'Changed targets<br><small>positive · contrastive</small>', claimPrompts: 'Evaluation probes<br><small>trace · reflection · invariant</small>',
       claimOutputs: 'Frozen agent outputs', claimMetrics: 'Metric stack<br><small>exact · core · transfer · execution</small>',
@@ -91,6 +93,7 @@
       heroDirectionOne: '机器学习', heroDirectionTwo: '算法', heroDirectionThree: '人工智能与 AI 智能体', heroDirectionFour: '数学建模',
       localTime: '北京时间', lastUpdated: '最后更新', pageViews: '浏览量', visitorIp: 'IP', locationXiamen: '福建 厦门',
       newsLabel: '最新动态', newsIntro: '近期更新',
+      newsNov2026: '升级 <a class="mentor-link" href="assets/papers/deltanar-aaai2027.pdf?v=web-20261130" target="_blank" rel="noopener">DeltaNAR</a> 为 GPU 原生 Anytime-DeltaNAR（支持 n=2048 与 10 个真实世界基础设施网），并与香港科技大学艺术与机器创造学部杨超教授完成 <a class="mentor-link" href="assets/papers/sam2-rpm-iccv2027.pdf?v=web-20261130" target="_blank" rel="noopener">SAM2-RPM</a>（拟投 ICCV 2027）。',
       newsHackathon: '参加 <a class="mentor-link" href="https://du5imhgxabl0d.cloudfront.net/portal" target="_blank" rel="noopener">NBA × AWS Broadcast Code 12 黑客松</a>，完成 <a class="mentor-link" href="https://andyshan11.github.io/courtvision/samples/amen-training-analysis-v21.mp4" target="_blank" rel="noopener">CourtVision</a>。',
       newsOne: '个人主页上线。',
       newsTwo: '在香港科技大学与<a class="mentor-link" href="https://sites.google.com/site/eeyangc/" target="_blank" rel="noopener" aria-label="杨灿教授主页">杨灿教授</a>开展暑期研究合作。',
@@ -102,7 +105,7 @@
       selectedManuscripts: '代表性论文', researchTitle: '代表性研究',
       researchIntro: '我的研究兴趣包括机器学习、算法、人工智能、AI 智能体与数学建模。',
       filterAll: '全部', filterCausal: '因果 AI', filterAgents: '智能体', filterGraphs: '图与推理',
-      venueIclr: 'ICLR · 在投', venueAaai: 'AAAI 2027 · 审稿中',
+      venueIclr: 'ICLR · 在投', venueAaai: 'AAAI 2027 · 审稿中', venueIccv: 'ICCV 2027 · 拟投稿',
       venueArxiv: 'arXiv 预印本',
       reviewNote: '<span></span>（此前NeurIPS分数<strong>5 4 4</strong>）', corresponding: '<sup>*</sup> 通讯作者。',
       prcdDiagramTitle: '先校准信任，再使用先验', prcdData: '观测数据', prcdPrior: '不可靠先验',
@@ -118,7 +121,8 @@
       deltaProcess: '编辑编码器<br><small>半环消息传递</small>', deltaGates: '双门控<br><small>受影响区 · 复制安全</small>',
       deltaCopy: '安全 → 复制', deltaRepair: '不安全 → 重算', deltaOutput: '更新后的解',
       deltaNote: '将旧解从普通特征变成可直接复用的计算资源。',
-      deltaDesc: '区分图更新后仍然有效的状态与必须重新计算的状态，实现避免不安全复制的增量推理。',
+      deltaDesc: '区分图更新后可安全复用的状态与需局部修复的路径，并进一步升级为 Anytime-DeltaNAR（纯 GPU O(log n) Bellman 证书验证、超时归零，零样本迁移至 10 个真实基础设施网，规模达 n=2048）。',
+      sam2Desc: '在冻结 SAM2.1 内原生接入 GPU 局部 ROI 对数几率残差概率记忆（0.88 ms/次点击）与反事实效用森林，在 A100 BF16 上降低端到端会话耗时 31.8%–48.7%，跨全部 4 个尺度与外部基准零微调迁移。',
       claimDiagramTitle: '先明确科学主张，再选择评价指标', claimFailure: '失败的源任务计划',
       claimTargets: '发生变化的目标任务<br><small>正迁移 · 对照迁移</small>', claimPrompts: '评价探针<br><small>轨迹 · 反思 · 不变量</small>',
       claimOutputs: '冻结的智能体输出', claimMetrics: '指标栈<br><small>精确 · 核心 · 迁移 · 执行</small>',
@@ -185,7 +189,7 @@
     });
     languageButton.textContent = language === 'zh' ? 'English' : '中文版';
     languageButton.setAttribute('aria-label', language === 'zh' ? 'Switch to English' : '切换到中文');
-    cvLink.href = language === 'zh' ? 'assets/Xihang_Shan_CV_CN.pdf' : 'assets/Xihang_Shan_CV_EN.pdf';
+    cvLink.href = language === 'zh' ? 'assets/Xihang_Shan_CV_CN.pdf?v=20261130' : 'assets/Xihang_Shan_CV_EN.pdf?v=20261130';
     cvLabel.textContent = language === 'zh' ? '简历' : 'CV';
     navToggle.setAttribute('aria-label', navigationLabel(navToggle.getAttribute('aria-expanded') === 'true'));
     document.querySelector('.skip-link').textContent = language === 'zh' ? '跳到正文' : 'Skip to content';

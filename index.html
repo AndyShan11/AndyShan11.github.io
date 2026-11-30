@@ -69,7 +69,7 @@
             "@id": "https://andyshan11.github.io/#profile",
             "url": "https://andyshan11.github.io/",
             "name": "Xihang Shan (单夕航) — Academic Homepage",
-            "dateModified": "2026-09-29",
+            "dateModified": "2026-11-30",
             "inLanguage": ["en", "zh-CN"],
             "isPartOf": { "@id": "https://andyshan11.github.io/#website" },
             "mainEntity": { "@id": "https://andyshan11.github.io/#person" }
@@ -103,7 +103,7 @@
             <span class="sun" aria-hidden="true">☀</span>
             <span class="moon" aria-hidden="true">◐</span>
           </button>
-          <a class="nav-cv" href="assets/Xihang_Shan_CV_EN.pdf" target="_blank" rel="noopener"><span class="cv-label">CV</span> <span>↗</span></a>
+          <a class="nav-cv" href="assets/Xihang_Shan_CV_EN.pdf?v=20261130" target="_blank" rel="noopener"><span class="cv-label">CV</span> <span>↗</span></a>
         </div>
       </nav>
     </header>
@@ -158,6 +158,7 @@
           <p data-i18n="newsIntro">Recent updates</p>
         </div>
         <div class="news-list" id="news-list">
+          <article class="news-row reveal"><time datetime="2026-11">Nov. 2026</time><p data-i18n-html="newsNov2026">Upgraded <a class="mentor-link" href="assets/papers/deltanar-aaai2027.pdf?v=web-20261130" target="_blank" rel="noopener">DeltaNAR</a> with GPU-native Anytime-DeltaNAR (n=2048 &amp; 10 real-world networks) and drafted <a class="mentor-link" href="assets/papers/sam2-rpm-iccv2027.pdf?v=web-20261130" target="_blank" rel="noopener">SAM2-RPM</a> (targeting ICCV 2027) with Prof. Chao Yang (HKUST AMC).</p></article>
           <article class="news-row reveal"><time datetime="2026-10">Oct. 2026</time><p data-i18n-html="newsHackathon">Built <a class="mentor-link" href="https://andyshan11.github.io/courtvision/samples/amen-training-analysis-v21.mp4" target="_blank" rel="noopener">CourtVision</a> for the <a class="mentor-link" href="https://du5imhgxabl0d.cloudfront.net/portal" target="_blank" rel="noopener">NBA × AWS Broadcast Code 12 Hackathon</a>.</p></article>
           <article class="news-row reveal"><time datetime="2026-08">Aug. 2026</time><p data-i18n="newsOne">Personal homepage launched.</p></article>
           <article class="news-row reveal"><time datetime="2026-07">Jul. 2026</time><p data-i18n-html="newsTwo">Summer research collaboration at HKUST with <a class="mentor-link" href="https://sites.google.com/site/eeyangc/" target="_blank" rel="noopener" aria-label="Prof. Can Yang's homepage">Prof. Can Yang</a>.</p></article>
@@ -183,7 +184,7 @@
 
         <div class="publication-grid">
           <article class="pub-card featured reveal" data-topic="causal">
-            <a class="pub-visual publication-figure" href="assets/papers/prcd-map-iclr.pdf?v=web-20261027" target="_blank" rel="noopener" aria-label="Open the PRCD-MAP paper PDF">
+            <a class="pub-visual publication-figure" href="assets/papers/prcd-map-iclr.pdf?v=web-20261130" target="_blank" rel="noopener" aria-label="Open the PRCD-MAP paper PDF">
               <video class="publication-animation" muted playsinline preload="metadata" poster="assets/papers/prcd-map.png" aria-hidden="true">
                 <source src="assets/papers/animations/prcd-map.mp4?v=20260811-sync2" type="video/mp4" />
                 <img src="assets/papers/prcd-map.png" alt="" />
@@ -197,13 +198,13 @@
               <div class="review-note" data-i18n-html="reviewNote"><span></span>(Previous NeurIPS scores: <strong>5 4 4</strong>)</div>
               <div class="pub-footer">
                 <span><b>Xihang Shan</b>, Da Zhou<sup>*</sup></span>
-                <span class="pub-links"><a href="assets/papers/prcd-map-iclr.pdf?v=web-20261027" target="_blank" rel="noopener">PDF ↗</a><a href="https://github.com/AndyShan11/PRCD-MAP" target="_blank" rel="noopener">GitHub ↗</a></span>
+                <span class="pub-links"><a href="assets/papers/prcd-map-iclr.pdf?v=web-20261130" target="_blank" rel="noopener">PDF ↗</a><a href="https://github.com/AndyShan11/PRCD-MAP" target="_blank" rel="noopener">GitHub ↗</a></span>
               </div>
             </div>
           </article>
 
           <article class="pub-card reveal" data-topic="graphs">
-            <a class="pub-visual publication-figure" href="assets/papers/deltanar-aaai2027.pdf?v=web-20261027" target="_blank" rel="noopener" aria-label="Open the DeltaNAR paper PDF">
+            <a class="pub-visual publication-figure" href="assets/papers/deltanar-aaai2027.pdf?v=web-20261130" target="_blank" rel="noopener" aria-label="Open the DeltaNAR paper PDF">
               <video class="publication-animation" muted playsinline preload="metadata" poster="assets/papers/deltanar.png" aria-hidden="true">
                 <source src="assets/papers/animations/deltanar.mp4?v=20260811-sync2" type="video/mp4" />
                 <img src="assets/papers/deltanar.png" alt="" />
@@ -213,10 +214,25 @@
             <div class="pub-info">
               <div class="pub-topline"><span class="venue" data-i18n="venueAaai">AAAI 2027 · Under review</span><span class="index">02</span></div>
               <h3>DeltaNAR: Learning What to Reuse and What to Recompute in Neural Algorithmic Reasoning</h3>
-              <p data-i18n="deltaDesc">Separates state that remains valid after a graph update from state that must be recomputed, enabling incremental reasoning without unsafe copying.</p>
+              <p data-i18n="deltaDesc">Separates safe reuse from local repair after graph edits, and extends to Anytime-DeltaNAR with GPU-native O(log n) Bellman certification, 0% deadline timeouts, and zero-shot transfer to 10 real-world networks up to n=2048.</p>
               <div class="pub-footer">
                 <span><b>Xihang Shan</b>, Ye Luo<sup>*</sup></span>
-                <span class="pub-links"><a href="assets/papers/deltanar-aaai2027.pdf?v=web-20261027" target="_blank" rel="noopener">PDF ↗</a><a href="https://github.com/AndyShan11/Delta-NAR" target="_blank" rel="noopener">GitHub ↗</a></span>
+                <span class="pub-links"><a href="assets/papers/deltanar-aaai2027.pdf?v=web-20261130" target="_blank" rel="noopener">PDF ↗</a><a href="https://github.com/AndyShan11/Delta-NAR" target="_blank" rel="noopener">GitHub ↗</a></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-card reveal" data-topic="vision">
+            <a class="pub-visual publication-figure" href="assets/papers/sam2-rpm-iccv2027.pdf?v=web-20261130" target="_blank" rel="noopener" aria-label="Open the SAM2-RPM paper PDF">
+              <img class="publication-poster" src="assets/papers/sam2-rpm.png" alt="SAM2-RPM multi-scale Pareto frontier" loading="lazy" />
+            </a>
+            <div class="pub-info">
+              <div class="pub-topline"><span class="venue" data-i18n="venueIccv">ICCV 2027 · In preparation</span><span class="index">03</span></div>
+              <h3>SAM2-RPM: Learning When to Recompute for Interactive Segmentation</h3>
+              <p data-i18n="sam2Desc">Grafts GPU-native logit-space local-ROI Residual Probability Memory (0.88 ms/click) and a counterfactual utility forest onto frozen SAM2.1 backbones, cutting end-to-end session latency by 31.8%–48.7% on A100 BF16 with zero-refit transfer across all 4 scales and external benchmarks.</p>
+              <div class="pub-footer">
+                <span><b>Xihang Shan</b>, Chao Yang<sup>*</sup></span>
+                <span class="pub-links"><a href="assets/papers/sam2-rpm-iccv2027.pdf?v=web-20261130" target="_blank" rel="noopener">PDF ↗</a></span>
               </div>
             </div>
           </article>
@@ -332,7 +348,7 @@
           <div class="site-meta-heading reveal">
             <p class="eyebrow" data-i18n="siteInfoLabel">Site information</p>
           </div>
-          <div class="hero-meta reveal" aria-label="Live website information" data-updated="2026-10-15T10:45:30+08:00">
+          <div class="hero-meta reveal" aria-label="Live website information" data-updated="2026-11-30T16:45:00+08:00">
             <div class="live-item"><span class="pulse-dot"></span><span class="live-label" data-i18n="localTime">Beijing time</span><strong id="current-time">—</strong></div>
             <div class="live-item"><span class="live-label" data-i18n="lastUpdated">Updated</span><strong id="last-updated">—</strong></div>
             <div class="live-item"><span class="live-label" data-i18n="pageViews">Views</span><strong id="page-views">—</strong></div>
